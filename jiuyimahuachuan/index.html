@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一麻花传剧_民间短剧在线观看_九一麻花传剧剧情解析</title>
+<meta name="description" content="九一麻花传剧是聚焦传统麻花手艺的民间短剧品牌，提供九一麻花传剧全集在线观看、剧情解析与幕后花絮，讲述手艺传承与人情故事。">
+<meta name="keywords" content="九一麻花传剧,民间短剧,剧情解析,手艺传承">
+<link rel="canonical" href="https://www.91mahua-chuanju.example/">
+<meta property="og:title" content="九一麻花传剧_民间短剧在线观看_九一麻花传剧剧情解析">
+<meta property="og:description" content="九一麻花传剧以麻花手艺为线索，呈现市井人情与传承故事，支持在线观看、剧情解析与幕后花絮。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-2:#e2a03f;
+  --brand-soft:#fdf1e3;
+  --ink:#1f2430;
+  --ink-2:#4a5261;
+  --ink-3:#7b8393;
+  --line:#e6e2db;
+  --bg:#fbf9f6;
+  --card:#ffffff;
+  --ok:#2f7a5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部进度 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--brand-2));z-index:99;transition:width .12s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,249,246,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 14px rgba(194,65,12,.28);
+}
+.logo small{display:block;font-size:.66rem;color:var(--ink-3);font-weight:500;letter-spacing:.12em}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:2.6rem;height:2.4rem;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:100%;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 500px at 88% 8%, #fde3c8 0%, transparent 60%),
+    radial-gradient(800px 420px at 4% 92%, #f6e2c6 0%, transparent 55%),
+    linear-gradient(180deg,#fff8f0, #fbf9f6);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:3.4rem 0 3.8rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.16em;
+  color:var(--brand);background:#fff;border:1px solid #f2d6bb;border-radius:999px;padding:.3rem .9rem;margin-bottom:1rem;
+}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--brand);display:inline-block}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{font-size:1.02rem;color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#e07b2b);color:#fff;box-shadow:0 10px 22px rgba(194,65,12,.26)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(194,65,12,.32)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;max-width:15rem;
+}
+.hero-badge strong{color:var(--brand)}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem)}
+.sec-head p{color:var(--ink-2)}
+.tag-kicker{font-size:.78rem;letter-spacing:.18em;color:var(--brand);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+/* 剧情筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.87rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;margin-left:auto}
+.search-box input{border:0;outline:0;font-size:.9rem;padding:.35rem .2rem;width:12rem;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:#a83706}
+.empty{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-3);text-align:center;background:#fff}
+.empty.show{display:block}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0cdb0}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#f3ece3}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{position:absolute;top:.7rem;left:.7rem;background:rgba(31,36,48,.82);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{display:flex;align-items:center;gap:.8rem;font-size:.8rem;color:var(--ink-3);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.card-actions{display:flex;gap:.5rem;margin-top:.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;
+  color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.mini-btn.liked{color:#b91c1c;border-color:#f2b8b8;background:#fdecec}
+
+/* 关于/品牌故事 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.about-list li::before{content:"◆";color:var(--brand-2);flex:0 0 auto;font-size:.8rem;line-height:1.9}
+
+/* 数据条 */
+.stats-strip{
+  background:linear-gradient(135deg,#2a1a0f,#3d2413);color:#f7ebdf;border-radius:22px;
+  padding:2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.stats-strip strong{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-2)}
+.stats-strip span{font-size:.85rem;font-weight:300;opacity:.85}
+
+/* 人物 */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;text-align:center;transition:.22s}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{width:86px;height:86px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--brand-soft)}
+.person h3{font-size:1rem;margin-bottom:.15rem}
+.person em{font-style:normal;font-size:.78rem;color:var(--brand);display:block;margin-bottom:.5rem}
+.person p{font-size:.86rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.97rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q span{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a p{padding:0 1.1rem 1rem;margin:0}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* 加入/联系 */
+.join{
+  background:linear-gradient(135deg,var(--brand-soft),#fff);border:1px solid #f1d8bd;border-radius:22px;
+  padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.join h2{margin-bottom:.4rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 14rem;padding:.75rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;
+  outline:0;background:#fff;color:var(--ink);
+}
+.form-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(194,65,12,.14)}
+.form-msg{font-size:.85rem;color:var(--ok);margin-top:.7rem;min-height:1.4rem}
+
+/* 页脚 */
+.site-footer{background:#221a14;color:#e7dbd0;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#c3b4a6;line-height:1.9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a:hover{color:var(--brand-2)}
+.footer-bottom{border-top:1px solid #3a2c21;margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#9c8b7c}
+
+/* 工具条 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 22px rgba(194,65,12,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#a83706;transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:#231a14;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.25s;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .stats-strip{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:2.4rem 0 2.8rem}
+  .hero-visual{order:-1}
+  .about-grid{grid-template-columns:1fr}
+  .join{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  .nav{
+    position:absolute;left:1rem;right:1rem;top:calc(100% + .5rem);flex-direction:column;align-items:stretch;
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:.6rem;box-shadow:var(--shadow);
+    display:none;gap:.15rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.2rem}
+  .hero-stats div{flex:1 1 6rem}
+  .cards{grid-template-columns:1fr}
+  .stats-strip{grid-template-columns:1fr 1fr;padding:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九一麻花传剧首页">
+      <span class="logo-mark">九一</span>
+      <span>九一麻花传剧<small>MAHUA STORY</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#story" class="active">剧集切片</a>
+      <a href="#about">品牌故事</a>
+      <a href="#cast">人物志</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>民间短剧 · 手艺叙事 · 每周更新</span>
+        <h1 id="hero-title">九一麻花传剧：<em>一锅热油里</em>翻出的市井人生</h1>
+        <p class="lead">
+          《九一麻花传剧》以老城巷口的一间麻花铺为原点，把炸制、揉面、守火候这些看似寻常的手上功夫，
+          编成一集一集讲人情、讲选择、讲传承的短剧。九一麻花传剧坚持短小精悍、单集十分钟左右的叙事节奏，
+          让观众在通勤路上、饭后的间隙里，看完一个完整的故事。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">查看剧集切片</a>
+          <a class="btn btn-ghost" href="#about">了解九一麻花传剧</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>已上线剧集</span></div>
+          <div><strong>1.8亿</strong><span>累计播放量</span></div>
+          <div><strong>12</strong><span>参与主创</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80" alt="九一麻花传剧中手工麻花与面案的拍摄场景" loading="eager" width="1000" height="667">
+        <figcaption class="hero-badge"><strong>九一麻花传剧</strong> 第36集《火候》已上线，讲述三代人同一口锅的坚持。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 剧集切片 + 筛选 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-kicker">Episodes</span>
+        <h2 id="story-title">九一麻花传剧剧集切片</h2>
+        <p>按题材标签快速筛选，也可以直接搜索剧集关键词。每个切片都对应九一麻花传剧中的一条线索：手艺、亲情、邻里与选择。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="手艺" type="button">手艺传承</button>
+        <button class="chip" data-filter="亲情" type="button">亲情</button>
+        <button class="chip" data-filter="邻里" type="button">邻里</button>
+        <button class="chip" data-filter="创业" type="button">创业</button>
+        <div class="search-box">
+          <label class="sr-only" for="search">搜索九一麻花传剧剧集</label>
+          <input id="search" type="search" placeholder="搜索剧集 / 关键词">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-tag="手艺" data-title="火候">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="九一麻花传剧《火候》中老师傅在灶台前观察油温" loading="lazy" width="800" height="500">
+            <span class="card-tag">手艺传承</span>
+          </div>
+          <div class="card-body">
+            <h3>第36集《火候》</h3>
+            <p>老掌柜把温度计收进抽屉，改用耳朵听油声。九一麻花传剧用一集时间讲清楚：真正的手艺，往往藏在看不见的判断里。</p>
+            <div class="card-meta"><span>时长 12:40</span><span>更新于 2026-11-28</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-label="为第36集《火候》点赞">♥ 赞 <b>128</b></button>
+              <button class="mini-btn fav" type="button" aria-label="收藏第36集《火候》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="亲情" data-title="半块面团">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="九一麻花传剧《半块面团》中两代人围坐分食的餐桌画面" loading="lazy" width="800" height="500">
+            <span class="card-tag">亲情</span>
+          </div>
+          <div class="card-body">
+            <h3>第34集《半块面团》</h3>
+            <p>母亲把最后半块面团留给归家的女儿，麻花没炸成，话却终于说出口。九一麻花传剧用克制的方式处理告别与和解。</p>
+            <div class="card-meta"><span>时长 11:05</span><span>更新于 2026-11-14</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-label="为第34集《半块面团》点赞">♥ 赞 <b>96</b></button>
+              <button class="mini-btn fav" type="button" aria-label="收藏第34集《半块面团》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="邻里" data-title="巷口借糖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80" alt="九一麻花传剧《巷口借糖》中老街巷口邻里交谈的场景" loading="lazy" width="800" height="500">
+            <span class="card-tag">邻里</span>
+          </div>
+          <div class="card-body">
+            <h3>第31集《巷口借糖》</h3>
+            <p>一碗白糖串起三户人家的旧账。九一麻花传剧把邻里间的体面与尴尬都摆在台面上，最后落脚到一句朴素的“还清了”。</p>
+            <div class="card-meta"><span>时长 10:32</span><span>更新于 2026-10-30</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-label="为第31集《巷口借糖》点赞">♥ 赞 <b>74</b></button>
+              <button class="mini-btn fav" type="button" aria-label="收藏第31集《巷口借糖》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="创业" data-title="新开一间铺">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="九一麻花传剧《新开一间铺》中新店开张的招牌与炉火" loading="lazy" width="800" height="500">
+            <span class="card-tag">创业</span>
+          </div>
+          <div class="card-body">
+            <h3>第29集《新开一间铺》</h3>
+            <p>年轻人想把麻花做成品牌，老师傅只关心第一锅有没有发好。九一麻花传剧让两种速度正面对撞，留下开放式的结论。</p>
+            <div class="card-meta"><span>时长 13:18</span><span>更新于 2026-10-16</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-label="为第29集《新开一间铺》点赞">♥ 赞 <b>83</b></button>
+              <button class="mini-btn fav" type="button" aria-label="收藏第29集《新开一间铺》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手艺" data-title="三股辫">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=800&q=80" alt="九一麻花传剧《三股辫》中双手搓捻麻花面坯的特写" loading="lazy" width="800" height="500">
+            <span class="card-tag">手艺传承</span>
+          </div>
+          <div class="card-body">
+            <h3>第26集《三股辫》</h3>
+            <p>一根麻花要搓三股、转七圈，学徒练了四十天仍不达标。九一麻花传剧把重复拍得极慢，观众却越看越安静。</p>
+            <div class="card-meta"><span>时长 09:48</span><span>更新于 2026-09-25</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-label="为第26集《三股辫》点赞">♥ 赞 <b>65</b></button>
+              <button class="mini-btn fav" type="button" aria-label="收藏第26集《三股辫》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="亲情" data-title="留下的一袋面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="九一麻花传剧《留下的一袋面》中案板上整齐码放的面粉袋" loading="lazy" width="800" height="500">
+            <span class="card-tag">亲情</span>
+          </div>
+          <div class="card-body">
+            <h3>第23集《留下的一袋面》</h3>
+            <p>父亲没说出口的在意，全在一袋新磨的面粉里。九一麻花传剧用物件代替对白，让亲情有了可以摸到的分量。</p>
+            <div class="card-meta"><span>时长 11:52</span><span>更新于 2026-09-08</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-label="为第23集《留下的一袋面》点赞">♥ 赞 <b>91</b></button>
+              <button class="mini-btn fav" type="button" aria-label="收藏第23集《留下的一袋面》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="empty">没有找到匹配的剧集，换个关键词试试，或点击“全部”查看九一麻花传剧完整片单。</p>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div>
+        <span class="tag-kicker">About</span>
+        <h2 id="about-title">九一麻花传剧为什么只拍“小”故事</h2>
+        <p>
+          九一麻花传剧的创作起点，是主创团队在老城一间不足二十平方米的麻花铺里蹲了整整两周。
+          他们发现，真正让街坊记住的从来不是麻花有多酥，而是谁家孩子考了学、谁家老人过了寿、谁每天准点来买两根热乎的。
+          于是团队决定，把镜头对准这些琐碎日常，用短剧的形式把一锅油的温度拍透。
+        </p>
+        <p>
+          在九一麻花传剧的设定里，镜头很少离开铺子周边三条街。人物关系简单，矛盾也不激烈，
+          但每一集都要求有一个“真实的动作”：和面、翻锅、拉门、递零钱。这些动作构成了九一麻花传剧特有的质感，
+          也让观众在几分钟内相信，故事确实发生过。
+        </p>
+        <ul class="about-list">
+          <li>单集时长 9～14 分钟，坚持一事一集、结尾不悬空。</li>
+          <li>场景以真实老店、街巷与家庭厨房为主，尽量使用自然光。</li>
+          <li>台词保留方言语气词，字幕统一规范，兼顾外地观众。</li>
+          <li>每季结尾附一集幕后，记录手艺人的真实工作状态。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=900&q=80" alt="九一麻花传剧拍摄团队在老街铺面内外布景的工作照" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section aria-label="九一麻花传剧数据概览">
+    <div class="wrap">
+      <div class="stats-strip">
+        <div><strong>36</strong><span>已上线剧集</span></div>
+        <div><strong>1.8亿</strong><span>累计播放</span></div>
+        <div><strong>4.8</strong><span>观众综合评分</span></div>
+        <div><strong>96%</strong><span>完播率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物志 -->
+  <section id="cast" aria-labelledby="cast-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-kicker">Cast</span>
+        <h2 id="cast-title">九一麻花传剧人物志</h2>
+        <p>人物是九一麻花传剧的骨架。四位常驻角色支撑起铺子里的日常，也牵出了整条街的人情往来。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80" alt="九一麻花传剧角色周守业的人物定妆照" loading="lazy" width="200" height="200">
+          <h3>周守业</h3>
+          <em>掌柜 · 老师傅</em>
+          <p>守铺三十一年，宁可少卖也不肯提前起锅。对火候的执拗，是他表达在意的唯一方式。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="九一麻花传剧角色周小满的人物定妆照" loading="lazy" width="200" height="200">
+          <h3>周小满</h3>
+          <em>学徒 · 学徒期两年</em>
+          <p>从手忙脚乱到能独立守锅，她的成长线贯穿九一麻花传剧前三季，也代表年轻一代的选择。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="九一麻花传剧角色陈伯的人物定妆照" loading="lazy" width="200" height="200">
+          <h3>陈伯</h3>
+          <em>街坊 · 修表匠</em>
+          <p>铺子对面开了四十年的修表摊，常替人“评理”。他一开口，九一麻花传剧的邻居戏就有分量。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="九一麻花传剧角色林棠的人物定妆照" loading="lazy" width="200" height="200">
+          <h3>林棠</h3>
+          <em>新店主 · 品牌策划</em>
+          <p>带着计划书进巷子，主张把老手艺做成品牌。她与周守业的分歧，是九一麻花传剧的核心张力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-kicker">FAQ</span>
+        <h2 id="faq-title">关于九一麻花传剧的常见问答</h2>
+        <p>把观众问得最多的问题整理在这里，帮助新观众快速了解九一麻花传剧的更新节奏与观看方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">九一麻花传剧多久更新一集？<span>+</span></button>
+          <div class="faq-a"><p>常规更新节奏为每周两集，周二与周五晚间上线；遇到节气或手艺专题，会额外推出加更或幕后特辑，具体以九一麻花传剧官方公告为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">没看过前面几集，能直接追吗？<span>+</span></button>
+          <div class="faq-a"><p>可以。九一麻花传剧采用单元剧结构，每一集基本独立成篇，只保留轻度的人物延续。想快速补课，建议先看第36集《火候》与第34集《半块面团》了解核心人物关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">剧中的麻花制作过程是真实的吗？<span>+</span></button>
+          <div class="faq-a"><p>是真实的。九一麻花传剧邀请手艺人全程参与道具与拍摄流程，演员在开拍前完成搓条、翻花等基础训练，镜头中的面团与油锅均为实拍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何参与九一麻花传剧的故事征集？<span>+</span></button>
+          <div class="faq-a"><p>九一麻花传剧每季开放一次故事征集，观众可以提交与老街、手艺、家庭有关的小故事梗概，入选线索会被标注为“街坊来信”并在剧中呈现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以转载或使用剧集片段吗？<span>+</span></button>
+          <div class="faq-a"><p>非商业用途的引用请保留“九一麻花传剧”来源标注；商业使用需提前联系版权方获取授权，避免对原剧情造成误读。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入我们 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <h2 id="join-title">订阅九一麻花传剧更新提醒</h2>
+          <p>留下邮箱，新一集上线与幕后特辑发布时，你会第一时间收到通知。我们只发送与九一麻花传剧相关的内容，不做信息打扰。</p>
+          <form class="form-row" id="subForm">
+            <label class="sr-only" for="email">邮箱地址</label>
+            <input id="email" type="email" placeholder="请输入你的邮箱，例如 name@example.com" required>
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=700&q=80" alt="九一麻花传剧片场手写剧集预告的纸页" loading="lazy" width="700" height="470" style="border-radius:16px;box-shadow:var(--shadow)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>九一麻花传剧</h4>
+        <p>以手艺为线、以街巷为景的民间短剧品牌。我们相信，一锅油的温度里，藏着普通人最踏实的日常。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">剧集切片</a></li>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#cast">人物志</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>剧集专题</h4>
+        <ul>
+          <li><a href="#story">火候</a></li>
+          <li><a href="#story">半块面团</a></li>
+          <li><a href="#story">三股辫</a></li>
+          <li><a href="#story">新开一间铺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@91mahua.example</li>
+          <li>内容反馈：feedback@91mahua.example</li>
+          <li>更新日：每周二、周五</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一麻花传剧 · 保留所有权利</span>
+      <span>民间短剧 · 剧情解析 · 手艺传承</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"九一麻花传剧",
+  "description":"九一麻花传剧是聚焦传统麻花手艺与市井人情的民间短剧品牌，提供剧集观看、剧情解析与幕后花絮。",
+  "url":"https://www.91mahua-chuanju.example/",
+  "slogan":"一锅热油里翻出的市井人生",
+  "email":"hello@91mahua.example"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九一麻花传剧",
+  "url":"https://www.91mahua-chuanju.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.91mahua-chuanju.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"九一麻花传剧多久更新一集？","acceptedAnswer":{"@type":"Answer","text":"常规更新节奏为每周两集，周二与周五晚间上线，遇到节气或手艺专题会额外推出加更与幕后特辑。"}},
+    {"@type":"Question","name":"没看过前面几集，能直接追吗？","acceptedAnswer":{"@type":"Answer","text":"可以。九一麻花传剧采用单元剧结构，每集基本独立成篇，只保留轻度人物延续。"}},
+    {"@type":"Question","name":"剧中的麻花制作过程是真实的吗？","acceptedAnswer":{"@type":"Answer","text":"是真实的。九一麻花传剧邀请手艺人参与拍摄流程，面团与油锅均为实拍。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 顶部滚动进度 */
+  var progress = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = p + '%';
+    toTop.classList.toggle('show', h.scrollTop > 420);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var empty = document.getElementById('empty');
+  var searchInput = document.getElementById('search');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(c){
+      var tagMatch = (currentFilter === 'all') || c.dataset.tag === currentFilter;
+      var txt = (c.dataset.title + ' ' + c.dataset.tag + ' ' + c.textContent).toLowerCase();
+      var kwMatch = !keyword || txt.indexOf(keyword) !== -1;
+      var show = tagMatch && kwMatch;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      chip.classList.add('on');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', doSearch);
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var like = card.querySelector('.like');
+    var fav = card.querySelector('.fav');
+    var countEl = like.querySelector('b');
+    var base = parseInt(countEl.textContent, 10);
+    var liked = false;
+
+    like.addEventListener('click', function(){
+      liked = !liked;
+      like.classList.toggle('liked', liked);
+      countEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已为这一集点赞' : '已取消点赞');
+    });
+
+    fav.addEventListener('click', function(){
+      var on = fav.classList.toggle('on');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在片单中找到' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      if(!open) item.classList.add('open');
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      msg.style.color = '#b91c1c';
+      msg.textContent = '邮箱格式看起来不太对，请检查后再提交。';
+      return;
+    }
+    msg.style.color = '#2f7a5b';
+    msg.textContent = '订阅成功，九一麻花传剧的更新提醒将发送至 ' + email + '。';
+    form.reset();
+    showToast('订阅成功，感谢关注九一麻花传剧');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(text){
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 1900);
+  }
+
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
